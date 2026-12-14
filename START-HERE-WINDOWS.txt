@@ -1,0 +1,15 @@
+FOODTECH LOCAL STARTUP (Windows)
+
+1) Start MySQL service.
+2) Open backend/src/main/resources/application.properties and set your MySQL password.
+3) Terminal 1:
+   cd backend
+   mvn spring-boot:run
+4) Terminal 2:
+   cd frontend
+   npm install
+   npm run dev
+5) Open http://localhost:5173
+
+Backend runs on http://localhost:8080
+If 'mvn' is not recognized, install Apache Maven first.

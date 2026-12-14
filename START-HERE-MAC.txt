@@ -1,0 +1,18 @@
+FOODTECH — MAC QUICK START
+
+1) Keep your current project folder as a backup before replacing anything.
+2) Extract this ZIP.
+3) Backend: open Terminal, cd into FoodTech-Smart-Food-Ordering/backend.
+4) Edit src/main/resources/application.properties and set DB_PASSWORD to the same MySQL password you use with mysql -u root -p.
+5) Run: mvn spring-boot:run
+6) Open a SECOND Terminal window. cd into FoodTech-Smart-Food-Ordering/frontend
+7) Run: npm install
+8) Run: npm run dev
+9) Open http://localhost:5173
+
+Backend health: http://localhost:8080/api/health
+Admin dashboard: click Admin Dashboard in the website header.
+
+Optional Groq: export GROQ_API_KEY='your_key' in the backend terminal before starting Spring Boot. Restart backend after setting it. Without a key, built-in recommendations continue to work.
+
+IMPORTANT: Admin routes are still demo/local-development routes and are not protected by authentication. Do not deploy this version publicly or use real customer data/payments until authentication, authorization, HTTPS, rate limiting, and production configuration are added.

@@ -1,0 +1,28 @@
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Backend
+backend/target/
+backend/.env
+backend/.env.local
+
+# Secrets and configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Java
+*.class
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
